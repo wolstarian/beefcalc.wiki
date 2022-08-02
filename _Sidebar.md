@@ -1,3 +1,0 @@
-Home
-
-Technical Overview
